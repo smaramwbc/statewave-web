@@ -1,10 +1,10 @@
 {
-  "github_stars": 260,
+  "github_stars": 258,
   "github_forks": 44,
-  "docker_pulls": 64760,
+  "docker_pulls": 64796,
   "pypi_version": "1.5.0",
-  "pypi_downloads_month": 141,
+  "pypi_downloads_month": 140,
   "npm_version": "1.5.0",
-  "npm_downloads_month": 102,
-  "fetched_at": "2026-11-30T17:56:39.839Z"
+  "npm_downloads_month": 103,
+  "fetched_at": "2026-12-02T00:49:56.310Z"
 }
